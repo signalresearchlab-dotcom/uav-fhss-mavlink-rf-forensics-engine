@@ -1,0 +1,28 @@
+{
+  "system": "Counter-UAS / UAV FHSS & MAVLink v2 (0xFD) RF Forensics Engine",
+  "sample_rate_hz": 20000000.0,
+  "hops_detected": 20,
+  "median_dwell_time_ms": 2.5,
+  "max_hop_freq_error_khz": 78.0,
+  "total_mavlink_bits": 4480,
+  "bit_errors": 0,
+  "mavlink_v2_crc_valid_packets": 20,
+  "first_packet": {
+    "seq": 0,
+    "lat": 24.815,
+    "lon": 67.082,
+    "alt_m": 120.0,
+    "speed_ms": 18.5,
+    "heading_deg": 48.5,
+    "crc_valid": true
+  },
+  "last_packet": {
+    "seq": 19,
+    "lat": 24.82355,
+    "lon": 67.09188,
+    "alt_m": 186.5,
+    "speed_ms": 18.5,
+    "heading_deg": 48.5,
+    "crc_valid": true
+  }
+}

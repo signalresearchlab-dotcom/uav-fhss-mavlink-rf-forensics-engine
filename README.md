@@ -1,0 +1,6 @@
+# Counter-UAS / UAV FHSS Control-Link & MAVLink v2 RF Forensics Engine
+
+An industrial-grade **Counter-UAS & Drone RF Forensics DSP Engine** in **Python & NumPy** that blindly tracks wideband `20 MSPS` Frequency-Hopping Spread Spectrum (`FHSS`, `400 hops/s`, `2.50 ms` dwell time) UAV downlinks, performs digital baseband de-hopping, demodulates `250 kbps` GFSK telemetry with **0 / 4,480 bit errors**, and decodes **20 / 20 CRC-16/MCRF4XX verified MAVLink v2 (`0xFD`)** GPS flight-trajectory packets.
+
+## Counter-UAS / UAV FHSS & MAVLink v2 Dashboard
+![UAV FHSS Dashboard](results/uav_fhss_mavlink_dashboard.png)
