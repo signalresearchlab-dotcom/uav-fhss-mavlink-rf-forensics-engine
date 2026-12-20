@@ -4,3 +4,11 @@ An industrial-grade **Counter-UAS & Drone RF Forensics DSP Engine** in **Python 
 
 ## Counter-UAS / UAV FHSS & MAVLink v2 Dashboard
 ![UAV FHSS Dashboard](results/uav_fhss_mavlink_dashboard.png)
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
