@@ -15,4 +15,4 @@ An industrial-grade **Counter-UAS & Drone RF Forensics DSP Engine** in **Python 
 
 ## Consulting, Custom R&D & Collaboration
 
-![Signal Research Lab — Consulting & Collaboration](https://github.com/signalresearchlab-dotcom)
+![Signal Research Lab — Consulting & Collaboration](https://raw.githubusercontent.com/signalresearchlab-dotcom/uav-fhss-mavlink-rf-forensics-engine/main/SIGNAL_RESEARCH_LAB_SERVICES.png)
